@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+ <html>
+   <head>
+    <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width,initial scale=1">
+      <title>This is me</title>
+   </head>
+     <body>
+       <h1>
+          Hi, I'm Alecxia!
+       </h1>
+        <h3>
+           (A complete newbie at coding)
+        </h3>
+<hr>
+     <p>
+      To test what I have learned thus far, I have challenged myself to create this webpage!
+     </p>
+      <br>
+       <p>
+          So far I have found everything I have learned quite interesting. 
+          I understand HTML is not a coding language and is quite literally just a drop in the bucket, 
+          but it is the first drop in <b>my</b> bucket. 
+          I have a long road ahead of me and by taking it one step at a time, I <i>will</i> achieve my goal.
+       </p>
+          <br>
+           <h3>
+             What is my main goal?
+           </h3>
+             <br>
+               <p>
+                 I want to become a front-end web developer. That is the straight forward answer...
+               </p>
+                 <br>
+                  <p>
+                    The not so straight forward answer: 
+                    I want to continue building myself up, front-end web development is only the first goal.
+                    I want to be able to work from the comfort of my <u>own</u> home. 
+                    Although I know that might not be an immediate possibility to start with.
+                    I want to be able to rely on myself more and build a more certain future.
+                    I know life is unpredictable and I might not be starting at the best time,
+                    but better later than never, right?
+                    I'm not looking to live an extravagant life, 
+                    but I'd like to be able to achieve what were previously generation's defenition of "success".
+                    Like being able to retire one day at a reasonable age, being able to go on a holiday once a year,
+                    being able to have my own home, being able to get cute pets and spend time with them, being able to get married
+                    and being able to pursue a hobby or two that I've been dreaming of for years.
+                  </p>
+                    <br>
+                     <p>
+                       These might seem like silly dreams or maybe even unachievable to some, but I'd like to work towards these things.
+                       I might have to adjust these over time and my plan to reach it. 
+                       I know I have to enjoy every day and appreciate what I have, for no one knows when their last day might be.
+                       And I will, from this year onward I will work to enjoy the present and keep looking forward to my future.
+                       <b>I believe I can achieve all that I desire, with detemination and effort, every day.</b>
+                     </p>
+                      <br>
+                       <h6>Thank you for taking the time to read this page!</h6>
+  </body>
+</html>
